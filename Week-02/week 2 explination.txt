@@ -1,0 +1,5 @@
+This program accepts electricity consumption units from the user.
+It calculates the electricity bill using different tariff slabs.
+It uses conditional statements to calculate the bill.
+It uses input validation to handle invalid inputs.
+It allows the user to calculate multiple electricity bills.
