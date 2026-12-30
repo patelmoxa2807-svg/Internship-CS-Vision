@@ -1,0 +1,5 @@
+This program accepts personal information from the user.
+It accepts three numerical values.
+It performs addition, subtraction, multiplication and division.
+It calculates the total and average.
+It uses input validation to handle invalid inputs.
